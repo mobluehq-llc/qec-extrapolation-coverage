@@ -1,6 +1,6 @@
 # Changelog
 
-## v1.2 (30 November 2026) - DOI: assigned at upload
+## v1.2 (30 November 2026) - DOI: 10.5281/zenodo.24706008
 No v1.1 number, table, result file or code path is changed.
 
 **Correction of interpretation.** v1.1 reported that R1 covered the reference in 91.0-94.0% of replicates on the second window "with very wide intervals" and that the predicted severe undercoverage did not occur. It did not test whether the remaining bias was negligible. The registered follow-up with at least 3000 errors per point (`results/final_check/`) shows that at d=3,5 and the two lowest targets coverage fell to 51.0-65.7% as the intervals narrowed while median prediction errors stayed similar: the high coverage depended on wide intervals and substantial bias remained. The original coverage measurements are unchanged.
