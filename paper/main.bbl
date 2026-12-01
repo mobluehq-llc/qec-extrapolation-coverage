@@ -6,7 +6,7 @@
 %Control: page (0) single
 %Control: year (1) truncated
 %Control: production of eprint (0) enabled
-\begin{thebibliography}{17}%
+\begin{thebibliography}{20}%
 \makeatletter
 \providecommand \@ifxundefined [1]{%
  \@ifx{#1\undefined}
@@ -97,23 +97,6 @@
   }\href {https://doi.org/10.1038/s41586-024-07107-7} {\bibfield  {journal}
   {\bibinfo  {journal} {Nature}\ }\textbf {\bibinfo {volume} {627}},\ \bibinfo
   {pages} {778} (\bibinfo {year} {2024})}\BibitemShut {NoStop}%
-\bibitem [{\citenamefont {{Google Quantum AI}}(2023)}]{google2023}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{Google Quantum AI}}},\
-  }\bibfield  {title} {\bibinfo {title} {Suppressing quantum errors by scaling
-  a surface code logical qubit},\ }\href
-  {https://doi.org/10.1038/s41586-022-05434-1} {\bibfield  {journal} {\bibinfo
-  {journal} {Nature}\ }\textbf {\bibinfo {volume} {614}},\ \bibinfo {pages}
-  {676} (\bibinfo {year} {2023})}\BibitemShut {NoStop}%
-\bibitem [{\citenamefont {{Google Quantum AI and
-  Collaborators}}(2025)}]{google2025}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{Google Quantum AI and
-  Collaborators}}},\ }\bibfield  {title} {\bibinfo {title} {Quantum error
-  correction below the surface code threshold},\ }\href
-  {https://doi.org/10.1038/s41586-024-08449-y} {\bibfield  {journal} {\bibinfo
-  {journal} {Nature}\ }\textbf {\bibinfo {volume} {638}},\ \bibinfo {pages}
-  {920} (\bibinfo {year} {2025})}\BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Gidney}\ and\ \citenamefont
   {Eker{\aa}}(2021)}]{gidneyekera2021}%
   \BibitemOpen
@@ -134,7 +117,7 @@
   {\bibfield  {journal} {\bibinfo  {journal} {Phys. Rev. A}\ }\textbf {\bibinfo
   {volume} {88}},\ \bibinfo {pages} {062308} (\bibinfo {year}
   {2013})}\BibitemShut {NoStop}%
-\bibitem [{\citenamefont {Mayer}\ \emph {et~al.}(2025)\citenamefont {Mayer},
+\bibitem [{\citenamefont {Mayer}\ \emph {et~al.}(2026)\citenamefont {Mayer},
   \citenamefont {Ganti}, \citenamefont {Onunkwo}, \citenamefont {Metodi},
   \citenamefont {Anker},\ and\ \citenamefont {Skryzalin}}]{mayer2025}%
   \BibitemOpen
@@ -143,11 +126,11 @@
   \bibinfo {author} {\bibfnamefont {U.}~\bibnamefont {Onunkwo}}, \bibinfo
   {author} {\bibfnamefont {T.}~\bibnamefont {Metodi}}, \bibinfo {author}
   {\bibfnamefont {B.}~\bibnamefont {Anker}},\ and\ \bibinfo {author}
-  {\bibfnamefont {J.}~\bibnamefont {Skryzalin}},\ }\href@noop {} {\bibinfo
-  {title} {Rare event simulation of quantum error-correcting circuits}}
-  (\bibinfo {year} {2025}),\ \bibinfo {note} {version 4, October 2026},\
-  \Eprint {https://arxiv.org/abs/2509.13678} {arXiv:2509.13678} \BibitemShut
-  {NoStop}%
+  {\bibfnamefont {J.}~\bibnamefont {Skryzalin}},\ }\bibfield  {title} {\bibinfo
+  {title} {Rare event simulation of quantum error-correcting circuits},\ }\href
+  {https://doi.org/10.22331/q-2026-10-15-2237} {\bibfield  {journal} {\bibinfo
+  {journal} {Quantum}\ }\textbf {\bibinfo {volume} {10}},\ \bibinfo {pages}
+  {2237} (\bibinfo {year} {2026})}\BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Heu{\ss}en}\ \emph {et~al.}(2024)\citenamefont
   {Heu{\ss}en}, \citenamefont {Winter}, \citenamefont {Rispler},\ and\
   \citenamefont {M{\"u}ller}}]{heussen2024}%
@@ -189,6 +172,23 @@
   }\href@noop {} {\bibinfo {title} {Analyzing decoders for quantum error
   correction}} (\bibinfo {year} {2026}),\ \Eprint
   {https://arxiv.org/abs/2603.20127} {arXiv:2603.20127} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {{Google Quantum AI}}(2023)}]{google2023}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{Google Quantum AI}}},\
+  }\bibfield  {title} {\bibinfo {title} {Suppressing quantum errors by scaling
+  a surface code logical qubit},\ }\href
+  {https://doi.org/10.1038/s41586-022-05434-1} {\bibfield  {journal} {\bibinfo
+  {journal} {Nature}\ }\textbf {\bibinfo {volume} {614}},\ \bibinfo {pages}
+  {676} (\bibinfo {year} {2023})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {{Google Quantum AI and
+  Collaborators}}(2025)}]{google2025}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{Google Quantum AI and
+  Collaborators}}},\ }\bibfield  {title} {\bibinfo {title} {Quantum error
+  correction below the surface code threshold},\ }\href
+  {https://doi.org/10.1038/s41586-024-08449-y} {\bibfield  {journal} {\bibinfo
+  {journal} {Nature}\ }\textbf {\bibinfo {volume} {638}},\ \bibinfo {pages}
+  {920} (\bibinfo {year} {2025})}\BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Mullan}\ \emph {et~al.}(2026)\citenamefont {Mullan},
   \citenamefont {Weippert},\ and\ \citenamefont {Brown}}]{mullan2026}%
   \BibitemOpen
@@ -227,4 +227,33 @@
   {https://doi.org/10.1093/biomet/26.4.404} {\bibfield  {journal} {\bibinfo
   {journal} {Biometrika}\ }\textbf {\bibinfo {volume} {26}},\ \bibinfo {pages}
   {404} (\bibinfo {year} {1934})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Kennedy}\ and\ \citenamefont
+  {O'Hagan}(2001)}]{kennedyohagan2001}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.~C.}\ \bibnamefont
+  {Kennedy}}\ and\ \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {O'Hagan}},\ }\bibfield  {title} {\bibinfo {title} {Bayesian calibration of
+  computer models},\ }\href@noop {} {\bibfield  {journal} {\bibinfo  {journal}
+  {Journal of the Royal Statistical Society: Series B}\ }\textbf {\bibinfo
+  {volume} {63}},\ \bibinfo {pages} {425} (\bibinfo {year} {2001})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {White}(1981)}]{white1981}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
+  {White}},\ }\bibfield  {title} {\bibinfo {title} {Consequences and detection
+  of misspecified nonlinear regression models},\ }\href@noop {} {\bibfield
+  {journal} {\bibinfo  {journal} {Journal of the American Statistical
+  Association}\ }\textbf {\bibinfo {volume} {76}},\ \bibinfo {pages} {419}
+  (\bibinfo {year} {1981})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Morris}\ \emph {et~al.}(2019)\citenamefont {Morris},
+  \citenamefont {White},\ and\ \citenamefont {Crowther}}]{morris2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {T.~P.}\ \bibnamefont
+  {Morris}}, \bibinfo {author} {\bibfnamefont {I.~R.}\ \bibnamefont {White}},\
+  and\ \bibinfo {author} {\bibfnamefont {M.~J.}\ \bibnamefont {Crowther}},\
+  }\bibfield  {title} {\bibinfo {title} {Using simulation studies to evaluate
+  statistical methods},\ }\href {https://doi.org/10.1002/sim.8086} {\bibfield
+  {journal} {\bibinfo  {journal} {Statistics in Medicine}\ }\textbf {\bibinfo
+  {volume} {38}},\ \bibinfo {pages} {2074} (\bibinfo {year}
+  {2019})}\BibitemShut {NoStop}%
 \end{thebibliography}%

@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 title: "How often do extrapolated logical error rates contain the truth? A coverage benchmark on the rotated surface code"
 type: software
-version: "1.1"
-date-released: "2026-11-25"
+version: "1.2"
+date-released: "2026-11-30"
 authors:
   - family-names: Faust
     given-names: Adam
@@ -11,4 +11,5 @@ authors:
 license: MIT
 repository-code: "https://github.com/mobluehq-llc/qec-extrapolation-coverage"
 doi: "10.5281/zenodo.24521482"
-abstract: "Reproducibility bundle for paper L (coverage of 95% intervals of extrapolated logical error rates, rotated surface code, d=3,5,7, with reference estimates by fault-stratified importance sampling, exact enumeration, and a certified d=9 interval): stim circuits and drivers, fitting recipes R1-R5, stored replicates, reference runs, pre-registration texts, the arXiv v7 source, and a stdlib-only recomputation of the headline coverage counts."
+abstract: "Reproducibility bundle for paper L (coverage of 95% intervals of extrapolated logical error rates, rotated surface code, d=3,5,7, with reference estimates by fault-stratified importance sampling, exact enumeration, and a certified d=9 interval): stim circuits and drivers, fitting recipes R1-R5, stored replicates, reference runs, pre-registration texts, the paper source (v1.2), and a stdlib-only recomputation of the headline coverage counts. v1.2 adds a correction of the interpretation of the free-exponent fit coverage on the second window, larger-distance forecasts scored against direct Monte Carlo, and the refined d=7 references."
+# DOI of release v1.2: assigned at upload (the doi above is the concept DOI of all versions)

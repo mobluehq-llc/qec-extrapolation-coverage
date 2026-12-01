@@ -1,3 +1,9 @@
+# v1.2 NOTE (comment added after the forecasts were frozen; no executable line changed).
+# `load_ref` looks for direct Monte Carlo files as direct_d{d}_p{p:g}.json (e.g. direct_d7_p0.001.json), but the archived files are named
+# direct_d{d}_p1e-3.json etc., so no direct value was ever combined: every reference used by the frozen forecasts is importance-sampling only
+# (inverse-variance combination of the two runs where a second run exists). Found after the d=9 and d=11 outcomes were known. The frozen outputs
+# (results/BLIND_D_FORECASTS.json, which records code_sha256 7bc27a07... of the file without this note) were produced by this code unchanged.
+# The as-intended inputs and other variants are in code/sens_blind.py (post hoc; results/L_forecast_input_sensitivity.csv).
 """Frozen blind-distance forecasts F1-F5 + local-exponent drift gate (idea L, SL3 pick 1).
 Reads ONLY stored d=3,5,7 files (truth_d{3,5,7}_*, truthextra_d{3,5,7}_*, direct_d{3,5,7}_*). Never opens any d>=9 file.
 numpy only. Usage: python3 blind_forecasts.py  -> results/BLIND_D_FORECASTS.json, results/BLIND_D_FORECASTS_gate.txt"""

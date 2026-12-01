@@ -32,3 +32,16 @@ Some files were pinned by SHA-256 prefix in `plans/` before their runs; those pi
 - paper/main.tex, supplement.tex, xr_*.tex: paper text v14. Sec. I archive link cites release v1.1 (10.5281/zenodo.24543057). No number, table or output changed.
 - paper/ABSTRACT.txt: current (v14) abstract replaces the v8 one.
 - README.md: cite line names the v1.1 DOI.
+
+## v1.2
+- `code/blind_forecasts.py`: a comment header was added (the direct-file lookup bug, found after the forecasts were frozen); no executable line changed. `results/BLIND_D_FORECASTS.json` records `code_sha256` 7bc27a07... of the file without the note. The plans pin that earlier hash.
+- `code/score_c_d9.py`: one host word removed from a comment.
+- `paper/main.tex`, `paper/supplement.tex`: leading `%` comment lines and the draft-marker code removed, date line set to version 1.2, one word ("draft" -> "paper") in the author statement; shipped sources otherwise equal the private text at the final review commit.
+- All other new code is as written (checked: no host names or absolute paths).
+
+| file | sha256 original | sha256 in this bundle |
+|---|---|---|
+| `code/blind_forecasts.py` | `7bc27a0754817eddaeb44892644efa40b7b689bd9bcce0ad9eca501fb2cc3b29` | `fab3e80cb805502526c6afcf2e7ddd05882931bcaa664a31ebdc40872b19e8ce` |
+| `code/score_c_d9.py` | `0bcbb8636c1a26762567ebcdbaabb4130446af7813e65e497a79934a18f3f74a` | `bec1fd534f9d15aed5f1a9b72cae09c2ca6e7328cc9ae8877a5b60c307d0bdad` |
+| `paper/main.tex` | `a6095b2850da5ea936d7d8054d774770b17a87b1e3006fa5b8383e2e92863df6` | `1788e05733a9eb751a790a32259281166cb2d1da1cd49cb7f4ec4ffc023ec6b0` |
+| `paper/supplement.tex` | `85a4f92f7bf0681ed311290e78d106d5d42d3d3b59d73e5e53ae5fd69ad017ec` | `c3e0f6764c689bd4da0158f53291ff540df5efeda68d26ac23a26326ba0c14f6` |
